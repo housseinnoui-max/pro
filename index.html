@@ -1,0 +1,50 @@
+<!DOCTYPE html>  <html lang="ar" dir="rtl">    <head>    
+<meta charset="UTF-8" />    
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />    
+<title>طلب المنتج</title>    
+<style>    
+  body { font-family: sans-serif; background:#f7f7f7; margin:0; padding:0; }    
+  .container { max-width:480px; margin:20px auto; background:white; padding:20px; border-radius:12px; box-shadow:0 0 10px rgba(0,0,0,0.1); }    
+  .product-img { width:100%; border-radius:12px; }    
+  h1 { font-size:22px; margin-bottom:10px; }    
+  p { line-height:1.6; }    
+  input, select, textarea { width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #ccc; font-size:16px; }    
+  button { width:100%; padding:12px; background:#28a745; color:white; font-size:18px; border:none; border-radius:8px; cursor:pointer; }    
+  button:hover { background:#218838; }    
+</style>    
+</head>    
+<body>    
+<div class="container">    
+  <img src="spiderman.jpg" class="product-img" alt="طاولة سبايدرمان" />    
+  <img src="hello-kitty.jpg" class="product-img" alt="طاولة هيلو كيتي" />    <h1>مكتب + كرسي للأطفال لمختلف النشاطات</h1>    
+  <p><strong>السعر: 2800 دج</strong></p>    
+  <p>املأ المعلومات التالية لإتمام طلبك. سنتصل بك للتأكيد.</p>    <form action="https://formsubmit.co/housseinnoui@gmail.com" method="POST">    
+    <input type="hidden" name="_captcha" value="false">  <label>الاسم واللقب:</label>    
+<input type="text" name="fullname" required>    <label>رقم الهاتف:</label>
+<input type="text" name="phone" required>
+
+<label>الولاية:</label>
+<input type="text" name="wilaya" required>
+
+<label>البلدية:</label>
+<input type="text" name="baladiya" required>
+
+<label>العنوان الكامل:</label>
+
+<textarea name="address" rows="3" required></textarea>    <label>الكمية:</label>
+<select name="quantity" required>
+
+  <option value="1">1</option>    
+  <option value="2">2</option>    
+  <option value="3">3</option>    
+</select>    <label>النوع:</label>
+<select name="gender" required>
+
+  <option value="أولاد">أولاد</option>    
+  <option value="بنات">بنات</option>    
+</select>    <button type="submit">إرسال الطلب</button>
+
+  </form>    
+</div>    
+</body>    
+</html>
